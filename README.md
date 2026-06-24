@@ -1,5 +1,11 @@
 # Task 04 - Preprocessing Protocol
 
+Dataset Used: Titanic Survival Prediction Dataset (Kaggle)
+
+Records: 891
+Features: Passenger demographics and travel information
+Target: Survival Prediction
+
 ## Objective
 
 Build a reusable and leak-free preprocessing pipeline for machine learning workflows.

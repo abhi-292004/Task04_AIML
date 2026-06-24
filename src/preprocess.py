@@ -9,9 +9,18 @@ from sklearn.preprocessing import OneHotEncoder
 
 def build_preprocessor():
 
-    numeric_features = ["Age", "Salary"]
+    numeric_features = [
+        "Age",
+        "Fare",
+        "SibSp",
+        "Parch",
+        "Pclass"
+    ]
 
-    categorical_features = ["City"]
+    categorical_features = [
+        "Sex",
+        "Embarked"
+    ]
 
     numeric_transformer = Pipeline(
         steps=[
